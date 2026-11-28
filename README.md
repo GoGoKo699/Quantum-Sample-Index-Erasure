@@ -30,6 +30,14 @@ A known projection of one address register onto its uniform state succeeds with 
 
 The [precise theorem](science/model.md) distinguishes fidelity from half trace distance. The [resource account](science/resources.md) states preparation, known gates, memory, failure and precision costs, and explains why a specially informative source-unitary completion need not be hard. No QRAM or free function table is supplied.
 
+## Run the specimen algorithm
+
+1. **Take one fresh graph-state copy.** Apply the inverse of the known uniform-state preparation to its address register. For a power-of-two address count, this is a Hadamard on each address qubit after known relabeling. Otherwise use the [known interval circuit](science/construction.md#controls-and-memory) compiled from the address count. Leave the value register untouched.
+2. **Measure the address in the computational basis.** On the all-zero outcome, send out the value register unmeasured. It is the exact coherent image in the ideal circuit. On any other outcome, discard the failed specimen and try a new one.
+3. **Enforce the copy budget.** Stop when an attempt succeeds or the stated cap is reached. If all attempts fail, return a fixed known value-register state. Count every acquisition, including failures. The streaming circuit holds one specimen at a time, with separate costs for the known address gates, any work qubits and finite-precision synthesis. [Attempts, fallback and memory](science/construction.md#a-bounded-unconditional-output)
+
+If the interface supplies a [preparation circuit and its inverse](science/resources.md#source-circuits-and-arbitrary-completions), amplify the same known address-success subspace using the source reflection. Charge one forward and one inverse call per source reflection. The [evaluation-oracle comparison](science/resources.md#ordinary-evaluation-access) uses the established coherent search and uncomputation algorithm.
+
 ## Why collective processing cannot remove the bottleneck
 
 The proof compares representation sectors of the source and target Gram matrices. A new tuple-harmonic calculation shows that a sublinear supply of graph-state copies retains almost all its weight in matching domain/range sectors. An accurate coherent image, even with arbitrary garbage, has little weight there. Finite hook bounds and an elementary hypergeometric image-overlap tail make the contradiction uniform at a linear copy cutoff.
