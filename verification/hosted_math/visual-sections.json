@@ -1,0 +1,14 @@
+{
+  "README.md": [
+    "Run the specimen algorithm",
+    "Main result"
+  ],
+  "science/construction.md": [
+    "One attempt",
+    "A bounded, unconditional output",
+    "Controls and memory"
+  ],
+  "science/resources.md": [
+    "Source circuits and arbitrary completions"
+  ]
+}
