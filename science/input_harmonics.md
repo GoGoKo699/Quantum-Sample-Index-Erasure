@@ -274,7 +274,13 @@ It is an intertwiner: domain permutations act on the physical index tuple, and r
 |\Phi_f^{(r)}\rangle.
 ```
 
-Let $`E`$ be an isotypic projector on the function-label space, and let $`P`$ be the projector onto the matching joint isotypic component of the physical space, including all physical multiplicities. Intertwining gives $`PT_r=T_rE`$. Since $`T_r^\dagger T_r=J_r`$,
+Let $`E`$ be an isotypic projector on the function-label space, and let $`P`$ be the projector onto the matching joint isotypic component of the physical space, including all physical multiplicities. The intertwining and Gram identities give
+
+```math
+PT_r=T_r E,\qquad T_r^\dagger T_r=J_r.
+```
+
+By cyclicity of the trace,
 
 ```math
 \mathrm{Tr}\!\left(E\frac{J_r}{L}\right)

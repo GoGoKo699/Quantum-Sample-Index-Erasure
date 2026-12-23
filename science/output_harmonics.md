@@ -28,7 +28,7 @@ For $`\lambda=(N-\ell,\nu)`$, define $`\bar\lambda=(M-\ell,\nu)`$. These equal-t
 E_{(N-\ell,\nu),(M-\ell,\nu)},
 ```
 
-including only valid partitions. A garbage Gram matrix means any positive semidefinite matrix *T* indexed by injections with $`T_{f,f}=1`$. It can have any rank, corresponding to an unrestricted garbage dimension.
+including only valid partitions. A garbage Gram matrix means any positive semidefinite matrix *T* indexed by injections with every diagonal entry equal to one. It can have any rank, corresponding to an unrestricted garbage dimension.
 
 **Output harmonic bound.** If $`N\ge64`$, $`M\ge N^4`$, and $`1\le K\le N/32`$, then every garbage Gram matrix satisfies
 
@@ -87,7 +87,7 @@ T=\sum_{\lambda,\mu} c_{\lambda,\mu}T_{\lambda,\mu},
 
 It suffices to bound a primitive term. The $`J`$ part of (2) contributes at most $`N/M`$, because dividing *T* by its trace gives a density matrix.
 
-For the $`Q`$ part, the Schur product $`T_{\lambda,\mu}\circ Q`$ is the Gram matrix of tensor-product feature vectors. The features of $`Q`$ are domain-trivial, so tensoring with them preserves the $`S_N`$ label $`\lambda`$. Thus its trace against $`\Pi_K`$ is zero if $`N-\lambda_1>K`$. Otherwise, only $`E_{\lambda,\bar\lambda}`$ can contribute.
+For the $`Q`$ part, the entrywise product of the primitive term with $`Q`$ is the Gram matrix of tensor-product feature vectors. The features of $`Q`$ are domain-trivial, so tensoring with them preserves the $`S_N`$ label $`\lambda`$. Thus its trace against $`\Pi_K`$ is zero if $`N-\lambda_1>K`$. Otherwise, only $`E_{\lambda,\bar\lambda}`$ can contribute.
 
 This domain-label argument is the content of the reduction used in [LR22, arXiv v3, Proposition 6.2](https://arxiv.org/pdf/1902.07336v3); the tensor-feature proof also explains why it applies to arbitrary garbage.
 

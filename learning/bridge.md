@@ -88,7 +88,7 @@ G_k=H\circ T.
 
 Here $`\circ`$ multiplies corresponding entries. Allowing arbitrary positive semidefinite, diagonal-one *T* allows arbitrary final garbage.
 
-Let $`L`$ be the number of injections. A conceptual superposition $`L^{-1/2}\sum_f|f\rangle|\Omega_f\rangle`$ has label-register state $`G_k^{\mathsf T}/L`$. This converts the overlaps into a normalized density operator. The algorithm is **not** supplied the enormous register $`|f\rangle`$; it exists only in the lower-bound argument.
+Let $`L`$ be the number of injections. A conceptual superposition $`L^{-1/2}\sum_f|f\rangle|\Omega_f\rangle`$ has a label-register state equal to the transpose of $`G_k`$ divided by $`L`$. This converts the overlaps into a normalized density operator. The algorithm is **not** supplied the enormous register $`|f\rangle`$; it exists only in the lower-bound argument.
 
 ## Use symmetry to find a probability that cannot agree
 
