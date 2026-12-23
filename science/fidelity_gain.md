@@ -122,7 +122,7 @@ The first summand pays for any repeated address. If there are no repeats the [to
 
 For a nonempty group, use a common isometric implementation of the processor and form the [purified label sum](copy_lower_bound.md) $`\Xi`$ of the conditional outputs. Project its physical output onto the target controlled by the mathematical injection label. Normalize the projected sum as a whole. Its overlap with $`\Xi`$ is $`\sqrt{F_{\rm group}}`$, since its squared norm before normalization is the group's mean fidelity. Zero fidelity needs no estimate. The projected state's reduced Gram has precisely the form in Section 2, up to transpose. The garbage vectors may have different norms but their squared norms sum to $`L`$. The projectors are real.
 
-Write $`z`$ for source leakage in this group and $`\tau\le a`$ for the projected state's probability inside $`\Pi_k`$. Cauchy–Schwarz in the two orthogonal pieces gives
+Write $`z\in[0,1]`$ for source leakage in this group and $`\tau\in[0,a]`$ for the projected state's probability inside $`\Pi_k`$. Cauchy–Schwarz in the two orthogonal pieces gives
 
 ```math
 \begin{aligned}
@@ -132,7 +132,7 @@ F_{\rm group}
 \end{aligned}
 ```
 
-For $`z\le1-a`$ maximize the first bound at $`\tau=a`$. For larger $`z`$ the last expression exceeds one. Use $`z=0`$ on the top group and $`z=\eta/W`$ on the lower group if present. Thus
+For $`z\le1-a`$ the first bound is maximized by taking the largest allowed value of the projected probability. For greater leakage the last expression exceeds one. Use $`z=0`$ on the top group and $`z=\eta/W`$ on the lower group if present. Thus
 
 ```math
 F_k\le a+2\sqrt{a(1-a)W\eta}+\eta .

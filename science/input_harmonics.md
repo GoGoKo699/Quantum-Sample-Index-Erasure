@@ -4,7 +4,7 @@
 
 The source supplies copies of a labelled superposition. This page identifies a part of its symmetry decomposition that remains large until the copy count is linear in the domain size. The [output bound](output_harmonics.md) shows why an erased image state, even with arbitrary residual registers, has little weight in the same part.
 
-Throughout, let $`\mathcal F`$ be the injections $`f:[N]\to[M]`$, let $`L=(M)_N`$, and use the [model's conventions](model.md):
+Throughout, use the set of injections $`f:[N]\to[M]`$ of size $`L=|\mathcal F|=(M)_N`$, and use the [model's conventions](model.md):
  
 ```math
 |a_f\rangle=\frac1{\sqrt N}\sum_{x=1}^N|x\rangle|f(x)\rangle,

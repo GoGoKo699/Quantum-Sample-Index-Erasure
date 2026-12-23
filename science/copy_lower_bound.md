@@ -29,7 +29,7 @@ Write
 \langle s_f|\rho_f|s_f\rangle,
 ```
 
-where $`\mathcal F`$ is the set of all such injections. Fidelity to a pure target means this squared overlap.
+where the sum runs over the full injection set of size $`|\mathcal F|=(M)_N`$. Fidelity to a pure target means this squared overlap.
 
 **Theorem.** If $`\overline F\ge2/3`$, then
 
