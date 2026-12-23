@@ -34,11 +34,21 @@ D_f=\frac12\Vert\rho_f-|s_f\rangle\langle s_f|\Vert_1.
 
 Thus fidelity means the population of the pure target, not its square root. A uniform half-trace guarantee $`D_f\le\varepsilon`$ implies $`F_f\ge1-\varepsilon`$, by measuring the target projector. The lower bound below is stronger than a uniform-input assertion: it applies to mean fidelity for a uniformly random injection.
 
-## Theorem: optimal fixed-accuracy copy cost
+## Fidelity at every range size
+
+Let $`p=N/M`$ and $`q=1-p`$. Denote the optimal mean fidelity by $`F_k`$. Random relabeling makes the optimum attainable on every input. For $`M>N`$, $`F_0=p`$, and with $`x=k/N`$ and $`1\le k\le N/8`$,
+
+```math
+F_k-p\asymp q\left[x+\sqrt{px}\min\{1,k/\sqrt N\}\right].
+```
+
+The constants are absolute. For $`k\ge N/8`$ the gain is of order $`q`$. Thus any fixed fraction of the available improvement strictly between zero and one costs order $`N`$ copies. This includes $`M=N+1`$. For $`M=N`$ the target is known and no copies are needed. See the [uniform converse](fidelity_gain.md) and [attaining collective operation](coherent_pairing.md).
+
+## Explicit fixed-accuracy bound for large ranges
 
 Let $`N\ge64`$ and $`M\ge N^4`$. Every processor whose mean fidelity over uniform injections is at least $`2/3`$ must consume more than $`N/32`$ copies. In particular, this applies to a processor attaining fidelity at least $`2/3`$ on every injection, or half trace error at most $`1/3`$ on every injection.
 
-Conversely, for every $`1\le N\le M`$ and $`0<\varepsilon<1`$, a known index projection and at most
+Conversely, for every $`1\le N\le M`$ and $`0\lt\varepsilon\lt1`$, a known index projection and at most
 
 ```math
 k=\left\lceil N\log\frac1\varepsilon\right\rceil
@@ -46,7 +56,7 @@ k=\left\lceil N\log\frac1\varepsilon\right\rceil
 
 copies produce an unconditional output with $`D_f\le\varepsilon`$ for every injection. For $`N=1`$, discarding the known address already gives the exact target.
 
-Consequently, at any fixed half-trace accuracy $`0<\varepsilon\le1/3`$, the worst-case specimen complexity in the stated large-range regime is
+Consequently, at any fixed half-trace accuracy $`0\lt\varepsilon\le1/3`$, the worst-case specimen complexity in the stated large-range regime is
 
 ```math
 C_\varepsilon(N,M)=\Theta_\varepsilon(N).
@@ -54,7 +64,7 @@ C_\varepsilon(N,M)=\Theta_\varepsilon(N).
 
 The upper bound and its complete failure accounting are in [construction](construction.md). The lower bound is proved in [copy lower bound](copy_lower_bound.md), with the two load-bearing components in [input harmonics](input_harmonics.md) and [output harmonics](output_harmonics.md).
 
-## Compare access models on the same task
+## Compare access models on the same large-range task
 
 | Input interface | Fixed-accuracy complexity | Scope |
 |---|---:|---|
@@ -68,5 +78,5 @@ An evaluation oracle generates one graph-state copy with one call. This does not
 
 ## What remains outside the theorem
 
-The matching law is for fixed accuracy and a range at least $`N^4`$. It is not a sharp classification for all $`M`$, a matching vanishing-error law, an optimal heralded-success formula, or an application-level runtime advantage. In particular, if $`M=N`$, every injection is a permutation and the target is the known uniform state; no samples are needed. This boundary rules out an unqualified all-range linear law.
+The normalized gain law leaves the fine dependence on the final error unresolved as the requested fraction tends to one. A sharp half-trace law for dense images, an optimal heralded-success formula and an application-level runtime comparison are separate questions.
 

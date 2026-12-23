@@ -1,5 +1,5 @@
 {
-  "arithmetic": "Python stdlib integers and Fraction; modular ranks explicitly labelled",
+  "arithmetic": "Python stdlib integers and Fraction, with labelled float summaries and modular ranks",
   "constant_gap": [
     {
       "M": 16777216,
@@ -79,6 +79,122 @@
       "source_lower": "3841/3969"
     }
   ],
+  "fidelity_gain": {
+    "adjacent_occupancy_windows": 160,
+    "coherent_pairs": [
+      {
+        "M": 6,
+        "N": 3,
+        "injections": 120,
+        "k": 2,
+        "overlap_squared": "16/225",
+        "positive_cross_term_squared": "64/2025",
+        "success": "4/15",
+        "unconditional_fidelity": "33/50",
+        "upper_count": 2
+      },
+      {
+        "M": 8,
+        "N": 3,
+        "injections": 336,
+        "k": 3,
+        "overlap_squared": "400/3969",
+        "positive_cross_term_squared": "400/35721",
+        "success": "20/63",
+        "unconditional_fidelity": "15947/31752",
+        "upper_count": 2
+      },
+      {
+        "M": 5,
+        "N": 4,
+        "injections": 120,
+        "k": 3,
+        "overlap_squared": "27/2048",
+        "positive_cross_term_squared": "243/163840",
+        "success": "3/32",
+        "upper_count": 2
+      },
+      {
+        "M": 5,
+        "N": 4,
+        "injections": 120,
+        "k": 3,
+        "overlap_squared": "27/2048",
+        "positive_cross_term_squared": "729/81920",
+        "success": "9/64",
+        "upper_count": 3
+      },
+      {
+        "M": 17,
+        "N": 16,
+        "injections": 1,
+        "k": 2,
+        "overlap_squared": "3375/8388608",
+        "positive_cross_term_squared": "50625/570425344",
+        "success": "15/2048",
+        "upper_count": 2
+      },
+      {
+        "M": 32,
+        "N": 16,
+        "injections": 1,
+        "k": 2,
+        "overlap_squared": "3375/123008",
+        "positive_cross_term_squared": "50625/15745024",
+        "success": "15/248",
+        "unconditional_fidelity": "136733/246016",
+        "upper_count": 2
+      }
+    ],
+    "hook_return_bounds": 170,
+    "hook_transition_bounds": 446,
+    "injection_spectra": [
+      {
+        "M": 3,
+        "N": 2,
+        "centered_return_by_range_diagram": {
+          "(2, 1)": "1/2",
+          "(3,)": "0"
+        },
+        "injections": 6,
+        "k": 1,
+        "largest_output_eigenvalue": "5/6",
+        "lower_domain_weight": "1/2",
+        "primitive_blocks": 4,
+        "source_leakage": "1/6"
+      },
+      {
+        "M": 5,
+        "N": 3,
+        "centered_return_by_range_diagram": {
+          "(4, 1)": "2/9",
+          "(5,)": "0"
+        },
+        "injections": 60,
+        "k": 1,
+        "largest_output_eigenvalue": "31/45",
+        "lower_domain_weight": "1/3",
+        "primitive_blocks": 9,
+        "source_leakage": "2/15"
+      },
+      {
+        "M": 5,
+        "N": 4,
+        "centered_return_by_range_diagram": {
+          "(3, 1, 1)": "1/4",
+          "(3, 2)": "3/8",
+          "(4, 1)": "1/12",
+          "(5,)": "0"
+        },
+        "injections": 120,
+        "k": 2,
+        "largest_output_eigenvalue": "7/8",
+        "lower_domain_weight": "11/16",
+        "primitive_blocks": 12,
+        "source_leakage": "11/80"
+      }
+    ]
+  },
   "hook_dimensions": {
     "minimum_ratio_to_claimed_lower_bound": "140735902912353/70368219889664",
     "scoped_direct_cancelled_hook_comparisons": 432,
@@ -221,7 +337,8 @@
   },
   "limitations": [
     "No large-range injection Gram was constructed.",
-    "Finite diagnostics do not prove the asymptotic copy lower bound or priority.",
+    "Finite diagnostics do not prove the asymptotic fidelity or copy laws.",
+    "Injection spectra test finite identities beyond the small-copy regime. No channel optimization is performed.",
     "Full exact characteristic polynomials only for tuple dimensions<=30; larger cases use exact identities/trace moments and two modular ranks.",
     "Scoped hook tests use representative tails, not an exhaustive partition sweep.",
     "Fidelity means target overlap <s|rho|s>; trace distance means half the trace norm."
@@ -241,7 +358,6 @@
         "M": 3,
         "N": 2,
         "conditioned_target_fidelity": "1",
-        "deliberately_wrong_one_over_M": "1/3",
         "injections_enumerated": 6,
         "matching_union_path_identity_checked": true,
         "nonuniform_index_fidelity": "9/10",
@@ -251,7 +367,6 @@
         "M": 5,
         "N": 3,
         "conditioned_target_fidelity": "1",
-        "deliberately_wrong_one_over_M": "1/5",
         "injections_enumerated": 60,
         "matching_union_path_identity_checked": true,
         "nonuniform_index_fidelity": "6/7",
@@ -261,7 +376,6 @@
         "M": 6,
         "N": 4,
         "conditioned_target_fidelity": "1",
-        "deliberately_wrong_one_over_M": "1/6",
         "injections_enumerated": 360,
         "matching_union_path_identity_checked": true,
         "nonuniform_index_fidelity": "5/6",
@@ -283,7 +397,7 @@
       }
     ]
   },
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "passed",
   "tuple_modules": [
     {

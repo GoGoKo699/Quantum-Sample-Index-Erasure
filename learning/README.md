@@ -10,6 +10,10 @@ Read the [model](../science/model.md), then the four-address example and complet
 
 The [access and resource comparison](../science/resources.md) explains why ordinary evaluation access, or a preparation circuit together with its inverse, admits the inherited square-root query scale. The preparation-circuit lower comparison is worst-case over valid completions; it is not a statement about every helpful completion.
 
+## Change the range
+
+Now try four addresses and five values. A uniform guess already scores $`4/5`$. The [worked example](bridge.md#measure-progress-from-the-uniform-guess) compares retrying with the goal of removing half the remaining error. Then follow [the gain bound](../science/fidelity_gain.md) and [coherent pairing](../science/coherent_pairing.md). Ask which measurement would destroy the extra gain.
+
 ## The 30-milestone map
 
 The [shared milestone map](milestones.md) has exactly 30 project-defined understanding targets in two phases.
@@ -30,4 +34,4 @@ Each milestone specifies a central question, understanding targets, dependencies
 - **Check the operational claims:** [model](../science/model.md) → [construction](../science/construction.md) → [resources](../science/resources.md).
 - **Check attribution and diagnostics:** [related work](../references/RELATED_WORK.md) and [verification guide](../verification/README.md).
 
-Keep the main qualifiers together throughout the route: only source copies are supplied to the specimen processor; the converse allows arbitrary collective channels and garbage; the matching law is at fixed accuracy in the stated large-range regime. If $`M=N`$, the image state is already known, so the same lower bound cannot hold without a range promise.
+Only copies are supplied, and arbitrary collective channels with garbage are allowed. Distinguish the fraction of recoverable fidelity at any range from the fixed-accuracy comparison at large range. At equal sizes the target is known.
