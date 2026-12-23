@@ -48,13 +48,13 @@ Writing $`V_r`$ for the larger sector's success vector, we have proved
 
 ```math
 \begin{aligned}
-\|V_r\|^2&=(r/N)hb,\\
+\Vert V_r\Vert^2&=(r/N)hb,\\
 \langle\Phi_f^{(r-1)},s_f|V_r\rangle
 &=\sqrt{r/N}\,h b\sqrt{(N-r+1)/N}.
 \end{aligned}
 ```
 
-The second line is real and positive. The cross term in fidelity is twice this line times $`\sqrt{p w_{r-1}w_r}`$. Measuring the individual count first would delete this term. The smaller sector already gives the baseline. The larger one can lose at most $`p w_r\|V_r\|^2`$ against the baseline, since all failures still return the uniform state. As $`q\le b\le 2q`$ and $`h`$ is bounded below, the total loss is at most $`2qx`$ and the gain before that loss is at least a constant times
+The second line is real and positive. The cross term in fidelity is twice this line times $`\sqrt{p w_{r-1}w_r}`$. Measuring the individual count first would delete this term. The smaller sector already gives the baseline. The larger one can lose at most $`p w_r\Vert V_r\Vert^2`$ against the baseline, since all failures still return the uniform state. As $`q\le b\le 2q`$ and $`h`$ is bounded below, the total loss is at most $`2qx`$ and the gain before that loss is at least a constant times
 
 ```math
 q\sqrt p\sum_{\rm pairs}\sqrt{(r/N) w_{r-1}w_r}.
