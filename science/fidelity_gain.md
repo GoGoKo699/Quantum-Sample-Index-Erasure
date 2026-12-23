@@ -50,13 +50,13 @@ The domain deletion sum has mean $`r`$ by its diagonal and eigenvalue at least $
 
 ## 2. Resolve one marked output value
 
-Let $`L=(M)_N`$ count injections. As in [output harmonics](output_harmonics.md), write the target Gram as $`H=pJ+qQ`$ with $`J`$ all ones. For every positive semidefinite garbage Gram $`T`$ of trace $`L`$ we show
+Let $`L=(M)_N`$ count injections. As in [output harmonics](output_harmonics.md), write the target Gram as $`H=pJ+qQ`$ with $`J`$ all ones. For every positive semidefinite garbage Gram *T* of trace $`L`$ we show
 
 ```math
 \mathrm{Tr}\left[\Pi_k(H\circ T)/L\right]\le a,\qquad a=p+4qx.
 ```
 
-Averaging over both permutation groups preserves the trace and makes the diagonal of $`T`$ constant. Multiplicity-freeness reduces the calculation to a single normalized primitive Gram. The $`J`$ term contributes at most $`p`$. Tensoring features with the centered target preserves the domain diagram, so only its own equal-tail partner can contribute to the $`Q`$ term. A domain level above $`k`$ contributes zero.
+Averaging over both permutation groups preserves the trace and makes the diagonal of *T* constant. Multiplicity-freeness reduces the calculation to a single normalized primitive Gram. The $`J`$ term contributes at most $`p`$. Tensoring features with the centered target preserves the domain diagram, so only its own equal-tail partner can contribute to the $`Q`$ term. A domain level above $`k`$ contributes zero.
 
 ### Same equal-tail block
 

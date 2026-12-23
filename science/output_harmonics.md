@@ -6,7 +6,7 @@ The argument uses the injection-space decomposition of Lindzey and Rosmanis [LR2
 
 ## Statement and notation
 
-Use the [model](model.md): $`\mathcal F`$ is the set of injections $`f:[N]\to[M]`$, and $`L=|\mathcal F|=(M)_N`$. For $`f,g\in\mathcal F`$, put
+In the [model](model.md), the set of injections $`f:[N]\to[M]`$ has size $`L=|\mathcal F|=(M)_N`$. For $`f,g\in\mathcal F`$, put
 
 ```math
 B(f,g)=|\mathrm{im}f\cap\mathrm{im}g|,
@@ -28,7 +28,7 @@ For $`\lambda=(N-\ell,\nu)`$, define $`\bar\lambda=(M-\ell,\nu)`$. These equal-t
 E_{(N-\ell,\nu),(M-\ell,\nu)},
 ```
 
-including only valid partitions. A garbage Gram matrix means any positive semidefinite matrix $`T`$ indexed by $`\mathcal F`$ with $`T_{f,f}=1`$. It can have any rank, corresponding to an unrestricted garbage dimension.
+including only valid partitions. A garbage Gram matrix means any positive semidefinite matrix *T* indexed by injections with $`T_{f,f}=1`$. It can have any rank, corresponding to an unrestricted garbage dimension.
 
 **Output harmonic bound.** If $`N\ge64`$, $`M\ge N^4`$, and $`1\le K\le N/32`$, then every garbage Gram matrix satisfies
 
@@ -77,7 +77,7 @@ The first inequality is equivalent to $`B(f,g)\le N`$. Negative entries of $`Q`$
 
 ## Reduce arbitrary garbage to one primitive block
 
-Average $`T`$ under $`S_N\times S_M`$. Since $`H`$ and $`\Pi_K`$ are invariant, this leaves the left side of (1) unchanged. The average remains positive semidefinite with diagonal one. The multiplicity-free decomposition writes it as a convex combination
+Average *T* under $`S_N\times S_M`$. Since $`H`$ and $`\Pi_K`$ are invariant, this leaves the left side of (1) unchanged. The average remains positive semidefinite with diagonal one. The multiplicity-free decomposition writes it as a convex combination
 
 ```math
 T=\sum_{\lambda,\mu} c_{\lambda,\mu}T_{\lambda,\mu},
@@ -85,7 +85,7 @@ T=\sum_{\lambda,\mu} c_{\lambda,\mu}T_{\lambda,\mu},
 \qquad \sum_{\lambda,\mu}c_{\lambda,\mu}=1.
 ```
 
-It suffices to bound a primitive term. The $`J`$ part of (2) contributes at most $`N/M`$, because $`T/L`$ is a density matrix.
+It suffices to bound a primitive term. The $`J`$ part of (2) contributes at most $`N/M`$, because dividing *T* by its trace gives a density matrix.
 
 For the $`Q`$ part, the Schur product $`T_{\lambda,\mu}\circ Q`$ is the Gram matrix of tensor-product feature vectors. The features of $`Q`$ are domain-trivial, so tensoring with them preserves the $`S_N`$ label $`\lambda`$. Thus its trace against $`\Pi_K`$ is zero if $`N-\lambda_1>K`$. Otherwise, only $`E_{\lambda,\bar\lambda}`$ can contribute.
 

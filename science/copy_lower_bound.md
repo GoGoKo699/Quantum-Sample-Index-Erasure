@@ -101,7 +101,7 @@ Taking the partial trace over the physical registers gives, respectively,
 H(f,g)=\langle s_f|s_g\rangle.
 ```
 
-Here $`\mathsf T`$ denotes matrix transpose, not the auxiliary Gram matrix. With half trace distance $`D(\rho,\sigma)=\tfrac12\Vert\rho-\sigma\Vert_1`$, pure-state trace distance and contractivity imply
+The superscript T denotes matrix transpose. Inside the product, *T* denotes the auxiliary Gram matrix. With half trace distance $`D(\rho,\sigma)=\tfrac12\Vert\rho-\sigma\Vert_1`$, pure-state trace distance and contractivity imply
 
 **Equation (2).**
 
@@ -127,7 +127,7 @@ The source lemma gives
 >\frac{30}{31}.
 ```
 
-The output lemma applies to the arbitrary Gram matrix $`T`$ and gives
+The output lemma applies to the arbitrary auxiliary Gram matrix and gives
 
 **Equation (4).**
 

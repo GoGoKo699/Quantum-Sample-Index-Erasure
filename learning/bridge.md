@@ -80,7 +80,13 @@ H(f,g)=\langle s_f|s_g\rangle
 \qquad B(f,g)=|\mathrm{im}f\cap\mathrm{im}g|.
 ```
 
-The source records agreement at the same addresses; the target records common values regardless of their addresses. Exact processing would therefore require $`G_k=H\circ T`$, where $`T(f,g)=\langle t_f|t_g\rangle`$ and $`\circ`$ multiplies corresponding entries. Allowing arbitrary positive semidefinite, diagonal-one $`T`$ allows arbitrary final garbage.
+The source records agreement at the same addresses; the target records common values regardless of their addresses. With $`T(f,g)=\langle t_f|t_g\rangle`$ the auxiliary overlaps, exact processing requires the entrywise product
+
+```math
+G_k=H\circ T.
+```
+
+Here $`\circ`$ multiplies corresponding entries. Allowing arbitrary positive semidefinite, diagonal-one *T* allows arbitrary final garbage.
 
 Let $`L`$ be the number of injections. A conceptual superposition $`L^{-1/2}\sum_f|f\rangle|\Omega_f\rangle`$ has label-register state $`G_k^{\mathsf T}/L`$. This converts the overlaps into a normalized density operator. The algorithm is **not** supplied the enormous register $`|f\rangle`$; it exists only in the lower-bound argument.
 
@@ -97,7 +103,7 @@ The [input argument](../science/input_harmonics.md) first separates repeated add
 \ge1-\frac{k}{N-k+1}.
 ```
 
-The [output argument](../science/output_harmonics.md) bounds the same probability on a target-times-garbage state, uniformly over all allowable $`T`$:
+The [output argument](../science/output_harmonics.md) bounds the same probability on a target-times-garbage state, uniformly over all allowable *T*:
 
 ```math
 \mathrm{Tr}\!\left(\Pi_k\frac{(H\circ T)^{\mathsf T}}L\right)
