@@ -1,5 +1,9 @@
 # Resource accounting and access comparison
 
+## Two uses of the same copies
+
+For any fixed fraction of the possible fidelity gain, retrying independent projections with a uniform fallback is optimal up to constant factors. For smaller budgets, the [collective procedure](coherent_pairing.md) keeps the copies coherent and erases a record of the number of distinct addresses. It can give a larger gain. It stores an input bank of $`k`$ specimens and uses extra registers for reversible relabeling, a partition and a selected slot. Its gate count and workspace are separate from the copy bound. The streaming memory estimates below apply to the retry protocol.
+
 ## Specimen preparation
 
 The input model counts each independently supplied graph-state copy as one consumed specimen. If physically acquiring a copy costs $`C_a`$ gates, a delivery time $`\tau_a`$, or other resources, those costs multiply the actual number consumed. The theorem does not build an unknown classical table into a free circuit.

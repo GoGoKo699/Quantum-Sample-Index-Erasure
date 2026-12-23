@@ -6,7 +6,7 @@ Each supplied example already contains a coherent superposition of all address-v
 
 The obstruction is not an unknown phase convention. All source amplitudes are equal and positive, and the unknown object is an ordinary classical injection. Nor is it explained by restricting the processor to independent measurements. The proof identifies representation components retained by source copies that are nearly absent from any accurate target output, even after arbitrary garbage is allowed.
 
-An executable oracle can instead query and uncompute on chosen coherent inputs. Its established square-root query law therefore supplies a sharp separation between two quantum input interfaces on the same standard state-generation problem.
+An executable oracle can instead query and uncompute on chosen coherent inputs. For the large ranges specified in the [model](model.md), its established square-root query law therefore supplies a sharp separation between two quantum input interfaces on the same standard state-generation problem.
 
 ## Why discarding an address does not solve the task
 
@@ -19,11 +19,11 @@ Tracing out the index gives
 
 The target density operator additionally contains all cross terms $`|f(x)\rangle\langle f(x')|/N`$ with $`x\ne x'`$. The mixture is enough to produce ordinary image samples; it is not the requested quantum state. In this account, index erasure names that coherence-preserving state-generation task and makes no statement about heat or physical memory erasure.
 
-## The range promise matters
+## The baseline changes with the range
 
-If $`M=N`$, every image is the full known range and the target can be prepared without source copies. More generally, a fixed uniform state on the full range has fidelity $`N/M`$ with every target. The lower theorem consequently keeps $`M\ge N^4`$ visible. Its proof uses the rarity of overlap between two random image sets in that regime; it is not a proof of the same linear law at every range size.
+When $`M=N`$ the image is known. For $`M=N+1`$ the uniform guess has fidelity $`N/(N+1)`$, so even a 99% target eventually requires no data. To recover **half the remaining error**, the fidelity must reach $`1-1/(2(N+1))`$. The [gain theorem](fidelity_gain.md) requires order $`N`$ examples for this task.
 
-The representation argument is finite at each $`N,M`$. The asymptotic fixed-accuracy statement follows by taking $`N\to\infty`$ while maintaining $`M\ge N^4`$. No order of limits in accuracy is hidden: a sharp vanishing-error law is not established.
+When $`M\ge N^4`$, that baseline is negligible. The [separate proof with explicit constants](copy_lower_bound.md) exploits rare intersections of independent images in this regime. Its oracle comparison stays in this regime as well. Neither route gives a sharp law for recovering a fraction tending to one.
 
 ## Source, processing, and output sizes
 

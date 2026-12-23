@@ -180,13 +180,13 @@ There are **14 background/preliminary milestones and 16 narrative/innovation mil
 
 **Central question.** How can powers of the source overlap be separated by the number of distinct addresses?
 
-**Understanding targets.** Interpret the falling-factorial expansion and its nonnegative occupancy weights. Explain why it is an identity of Gram matrices and does not assume that the processor measures collision patterns.
+**Understanding targets.** Interpret the falling-factorial expansion and its nonnegative occupancy weights. Explain why it is an identity of Gram matrices and does not assume that the processor measures collision patterns. Compare a measurement of the exact distinct count with a measurement of only a neighboring pair. Identify which amplitudes can still interfere.
 
 **Dependencies and story role.** Requires M07 and M14. Start the new mechanism with a local algebraic identity.
 
 **Conceptual connection.** Repeated addresses are accounted for exactly, so the argument remains valid when the number of copies grows linearly with the domain.
 
-**Sources.** [Input harmonics: distinct-index expansion](../science/input_harmonics.md); [bridge](bridge.md).
+**Sources.** [Input harmonics: distinct-index expansion](../science/input_harmonics.md); [bridge](bridge.md). [Coherent pairing](../science/coherent_pairing.md).
 
 ### M16 — Distinct tuples and a uniform domain marginal
 
@@ -240,25 +240,25 @@ There are **14 background/preliminary milestones and 16 narrative/innovation mil
 
 **Central question.** How much matching harmonic weight survives in the full $`k`$-copy source?
 
-**Understanding targets.** Use the deletion-map rank bound, tuple marginal, nested projectors, and occupancy weights to obtain the source estimate. Explain its uniformity in $`M\ge N`$ and its allowed linear-copy regime.
+**Understanding targets.** Use the deletion-map rank bound, tuple marginal, nested projectors, and occupancy weights to obtain the source estimate. Explain its uniformity in $`M\ge N`$ and its allowed linear-copy regime. Subtract the two transposition deficits. Explain how the deletion expectation bounds leakage even when one value is missing.
 
 **Dependencies and story role.** Requires M15–M19. Integrate the input-side mechanism into the first load-bearing inequality.
 
 **Conceptual connection.** The proof now controls the original unrestricted source family, with no imposed independent-measurement strategy.
 
-**Sources.** [Input harmonics: source-weight lemma and final averaging](../science/input_harmonics.md); [copy lower bound](../science/copy_lower_bound.md).
+**Sources.** [Input harmonics: source-weight lemma and final averaging](../science/input_harmonics.md); [copy lower bound](../science/copy_lower_bound.md). [Fidelity gain](../science/fidelity_gain.md).
 
 ### M21 — Separate the target's known uniform part
 
 **Central question.** What part of the target family is already known without a source sample?
 
-**Understanding targets.** Project target vectors onto the uniform state on the full range. Explain the standard-component Gram matrix, its domain-trivial action, and the pointwise bound by image overlap.
+**Understanding targets.** Project target vectors onto the uniform state on the full range. Explain the standard-component Gram matrix, its domain-trivial action, and the pointwise bound by image overlap. Compute the best no-copy fidelity from the two eigenspaces of the average target. Compare four addresses in a range of five with a known full image.
 
 **Dependencies and story role.** Requires M02, M07–M09, and M12. Begin the output-side mechanism with the target's own structure.
 
 **Conceptual connection.** The known component contributes the explicit $`N/M`$ term and anticipates the boundary where the target becomes known entirely.
 
-**Sources.** [Output harmonics: uniform target component](../science/output_harmonics.md); [interpretation: range promise](../science/interpretation.md).
+**Sources.** [Output harmonics: uniform target component](../science/output_harmonics.md); [interpretation: range promise](../science/interpretation.md). [Fidelity gain](../science/fidelity_gain.md).
 
 ### M22 — Arbitrary garbage and primitive blocks
 
@@ -288,13 +288,13 @@ There are **14 background/preliminary milestones and 16 narrative/innovation mil
 
 **Central question.** How does an isotypic projector produce the weighted overlap sum in the minimal case?
 
-**Understanding targets.** Derive the constant diagonal, bounded normalized entries, and row-square normalization from transitivity, positivity, and idempotence. Explain the exact trace expression without importing a cutoff from an earlier query proof.
+**Understanding targets.** Derive the constant diagonal, bounded normalized entries, and row-square normalization from transitivity, positivity, and idempotence. Explain the exact trace expression without importing a cutoff from an earlier query proof. Compress the indicator of a marked value to a matching block. Use branching and its mean to find the two eigenvalues and the return probability.
 
 **Dependencies and story role.** Requires M07–M08, M20–M22. Identify the mathematical object remaining after nonminimal blocks have been controlled.
 
 **Conceptual connection.** Elementary projector identities supply the spherical-function properties actually needed by this argument.
 
-**Sources.** [Output harmonics: minimal garbage blocks](../science/output_harmonics.md); LR22 Propositions 4.7–4.8 and the comparison with its Section 6, credited there.
+**Sources.** [Output harmonics: minimal garbage blocks](../science/output_harmonics.md); LR22 Propositions 4.7–4.8 and the comparison with its Section 6, credited there. [Fidelity gain](../science/fidelity_gain.md).
 
 ### M25 — A finite overlap cutoff at linear rank
 
@@ -308,62 +308,62 @@ There are **14 background/preliminary milestones and 16 narrative/innovation mil
 
 **Sources.** [Output harmonics: weighted overlap tail and cutoff arithmetic](../science/output_harmonics.md); [model: parameter regime](../science/model.md).
 
-### M26 — Every ideal erased output has little matching weight
+### M26 — How much matching weight can an ideal output retain?
 
 **Central question.** How do the target decomposition and both garbage cases combine into one bound?
 
-**Understanding targets.** Assemble the known uniform contribution, nonminimal dimension ratio, minimal overlap bound, and convexity. Explain why the resulting output inequality covers arbitrary auxiliary dimension and function dependence.
+**Understanding targets.** Assemble the known uniform contribution, nonminimal dimension ratio, minimal overlap bound, and convexity. Explain why the resulting output inequality covers arbitrary auxiliary dimension and function dependence. Separate the uniform contribution at dense images from the small estimate available for large ranges.
 
 **Dependencies and story role.** Requires M21–M25. Integrate the output-side mechanism into the second load-bearing inequality.
 
 **Conceptual connection.** The source and ideal output are now bounded in the same projector, making a channel-level contradiction possible.
 
-**Sources.** [Output harmonic bound](../science/output_harmonics.md); [copy lower bound](../science/copy_lower_bound.md).
+**Sources.** [Output harmonic bound](../science/output_harmonics.md); [copy lower bound](../science/copy_lower_bound.md). [Fidelity gain](../science/fidelity_gain.md).
 
 ### M27 — Approximate outputs still force close Gram states
 
 **Central question.** Why cannot a small output error hide the harmonic mismatch?
 
-**Understanding targets.** Project a Stinespring output onto its target, normalize the resulting garbage, and form the proof-only label purifications. Explain the average-overlap inequality and the square-root trace-distance bound, including complex Gram transposes.
+**Understanding targets.** Project a Stinespring output onto its target, normalize the resulting garbage, and form the proof-only label purifications. Explain the average-overlap inequality and the square-root trace-distance bound, including complex Gram transposes. Compare the projected purification with the original label sum. Explain why a trace normalization suffices even if the garbage norms vary.
 
 **Dependencies and story role.** Requires M06–M07, M13, M20, and M26. Connect ideal harmonic statements to an approximate arbitrary processor.
 
 **Conceptual connection.** The argument obtains a target-times-garbage comparison from actual fidelity; it never assumes exact output factorization for an imperfect processor.
 
-**Sources.** [Copy lower bound: preserved Gram matrix](../science/copy_lower_bound.md); [bridge: approximation comparison](bridge.md).
+**Sources.** [Copy lower bound: preserved Gram matrix](../science/copy_lower_bound.md); [bridge: approximation comparison](bridge.md). [Fidelity gain](../science/fidelity_gain.md).
 
 ### M28 — The quantitative contradiction
 
 **Central question.** Which two probabilities cannot coexist when only a small linear number of copies is supplied?
 
-**Understanding targets.** Compare the source and output sector bounds for $`k\le N/32`$ with the fidelity-based trace-distance bound. Explain the average-case theorem and the separate zero-copy endpoint without treating conservative constants as optimal.
+**Understanding targets.** Compare the source and output sector bounds for $`k\le N/32`$ with the fidelity-based trace-distance bound. Explain the average-case theorem and the separate zero-copy endpoint without treating conservative constants as optimal. For general ranges, average over address permutations and separate the highest domain degree. Derive the occupancy factor in the cross term.
 
 **Dependencies and story role.** Requires M20, M26, and M27. Join the local proof components into the linear specimen converse.
 
 **Conceptual connection.** One mathematically defined projector witnesses an incompatibility for every allowed processor, including those with unlimited memory and garbage.
 
-**Sources.** [Copy lower bound: theorem and harmonic disagreement](../science/copy_lower_bound.md); [model: main result](../science/model.md).
+**Sources.** [Copy lower bound: theorem and harmonic disagreement](../science/copy_lower_bound.md); [model: main result](../science/model.md). [Fidelity gain](../science/fidelity_gain.md).
 
 ### M29 — A matching law with paid access and controls
 
 **Central question.** What exactly is matched by the linear upper and lower bounds?
 
-**Understanding targets.** Combine the hard-budget construction with the fixed-accuracy converse. Account for source acquisitions, known controls, precision, streaming memory, and the distinction between evaluation calls and copies; explain the worst-case-over-completions qualifier for source circuits.
+**Understanding targets.** Combine the hard-budget construction with the fixed-accuracy converse. Account for source acquisitions, known controls, precision, streaming memory, and the distinction between evaluation calls and copies; explain the worst-case-over-completions qualifier for source circuits. Route two adjacent counts to the same garbage, compute the positive cross term and count singleton merges. Compare collective storage with retry memory.
 
 **Dependencies and story role.** Requires M03–M06 and M28. Turn the proved inequality into a complete operational resource comparison.
 
 **Conceptual connection.** The attaining algorithm needs little coherent memory, while the converse permits much more; an input-interface gap is not an application runtime advantage.
 
-**Sources.** [Construction](../science/construction.md); [resources](../science/resources.md); Childs §19.3 and §§21.1–21.2; [related work](../references/RELATED_WORK.md).
+**Sources.** [Construction](../science/construction.md); [resources](../science/resources.md); Childs §19.3 and §§21.1–21.2; [related work](../references/RELATED_WORK.md). [Coherent pairing](../science/coherent_pairing.md).
 
 ### M30 — The whole result and its boundary
 
 **Central question.** What can now be concluded, after inherited ingredients and all qualifiers are stated?
 
-**Understanding targets.** Explain the all-positive injection source, linear copy requirement, arbitrary-processor scope, and inherited square-root executable-access comparison as one scientific story. Use $`M=N`$ to expose the need for the range promise, and distinguish fixed accuracy from unproved optimal vanishing-error or heralded laws.
+**Understanding targets.** Explain the all-positive injection source, linear copy requirement, arbitrary-processor scope, and inherited square-root executable-access comparison as one scientific story. Use $`M=N`$ to explain why the gain is measured from the best uniform guess, and distinguish fixed accuracy from unproved optimal vanishing-error or heralded laws. Compare the two gains at the square-root copy scale for a half-full image.
 
 **Dependencies and story role.** Requires M14 and M15–M29. Integrate the narrative into the contribution, its significance, and its actual limits.
 
 **Conceptual connection.** Coherent examples contain quantum data, yet their presence does not supply the reversible operations that quantum algorithms may require.
 
-**Sources.** [Model](../science/model.md); [interpretation](../science/interpretation.md); [related work](../references/RELATED_WORK.md); [scientific route](../science/README.md); [anchor and bridge](anchor.md).
+**Sources.** [Model](../science/model.md); [interpretation](../science/interpretation.md); [related work](../references/RELATED_WORK.md); [scientific route](../science/README.md); [anchor and bridge](anchor.md). [Coherent pairing](../science/coherent_pairing.md).

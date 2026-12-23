@@ -3,7 +3,7 @@
   "expressions": [
     {
       "path": "README.md",
-      "index": 5,
+      "index": 18,
       "source_sha256": "ad79a7c72a06f8c03dc7f17d7cf76c3ba02cc56d709f8530833dde9a181d7e58",
       "required_text": [
         "M",
@@ -14,7 +14,7 @@
     },
     {
       "path": "README.md",
-      "index": 11,
+      "index": 24,
       "source_sha256": "c5c9a6218a8520046bf5e72907dde4f9f1bfe64bb12d08bc2c44cc5a536cb7ce",
       "required_text": [
         "Θ",
@@ -23,7 +23,7 @@
     },
     {
       "path": "README.md",
-      "index": 13,
+      "index": 26,
       "source_sha256": "33537ab533b6d1f4d0f77d65c987f595df36d0d061e09f72e2c2c52b1aa65116",
       "required_text": [
         "Θ",
@@ -40,13 +40,49 @@
     },
     {
       "path": "science/model.md",
-      "index": 14,
+      "index": 27,
       "source_sha256": "ad79a7c72a06f8c03dc7f17d7cf76c3ba02cc56d709f8530833dde9a181d7e58",
       "required_text": [
         "M",
         "≥",
         "N",
         "4"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 12,
+      "source_sha256": "92d9373d725ce576686fab66a0bcd77b2fb0dfee3026abd4d80b97a2d15b9556",
+      "required_text": [
+        "F",
+        "p",
+        "q",
+        "x",
+        "N"
+      ]
+    },
+    {
+      "path": "science/fidelity_gain.md",
+      "index": 11,
+      "source_sha256": "92d9373d725ce576686fab66a0bcd77b2fb0dfee3026abd4d80b97a2d15b9556",
+      "required_text": [
+        "F",
+        "p",
+        "q",
+        "x",
+        "N"
+      ]
+    },
+    {
+      "path": "science/model.md",
+      "index": 20,
+      "source_sha256": "92d9373d725ce576686fab66a0bcd77b2fb0dfee3026abd4d80b97a2d15b9556",
+      "required_text": [
+        "F",
+        "p",
+        "q",
+        "x",
+        "N"
       ]
     }
   ]

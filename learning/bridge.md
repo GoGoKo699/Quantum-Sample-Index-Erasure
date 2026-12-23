@@ -80,9 +80,15 @@ H(f,g)=\langle s_f|s_g\rangle
 \qquad B(f,g)=|\mathrm{im}f\cap\mathrm{im}g|.
 ```
 
-The source records agreement at the same addresses; the target records common values regardless of their addresses. Exact processing would therefore require $`G_k=H\circ T`$, where $`T(f,g)=\langle t_f|t_g\rangle`$ and $`\circ`$ multiplies corresponding entries. Allowing arbitrary positive semidefinite, diagonal-one $`T`$ allows arbitrary final garbage.
+The source records agreement at the same addresses; the target records common values regardless of their addresses. With $`T(f,g)=\langle t_f|t_g\rangle`$ the auxiliary overlaps, exact processing requires the entrywise product
 
-Let $`L`$ be the number of injections. A conceptual superposition $`L^{-1/2}\sum_f|f\rangle|\Omega_f\rangle`$ has label-register state $`G_k^{\mathsf T}/L`$. This converts the overlaps into a normalized density operator. The algorithm is **not** supplied the enormous register $`|f\rangle`$; it exists only in the lower-bound argument.
+```math
+G_k=H\circ T.
+```
+
+Here $`\circ`$ multiplies corresponding entries. Allowing arbitrary positive semidefinite, diagonal-one *T* allows arbitrary final garbage.
+
+Let $`L`$ be the number of injections. A conceptual superposition $`L^{-1/2}\sum_f|f\rangle|\Omega_f\rangle`$ has a label-register state equal to the transpose of $`G_k`$ divided by $`L`$. This converts the overlaps into a normalized density operator. The algorithm is **not** supplied the enormous register $`|f\rangle`$; it exists only in the lower-bound argument.
 
 ## Use symmetry to find a probability that cannot agree
 
@@ -97,7 +103,7 @@ The [input argument](../science/input_harmonics.md) first separates repeated add
 \ge1-\frac{k}{N-k+1}.
 ```
 
-The [output argument](../science/output_harmonics.md) bounds the same probability on a target-times-garbage state, uniformly over all allowable $`T`$:
+The [output argument](../science/output_harmonics.md) bounds the same probability on a target-times-garbage state, uniformly over all allowable *T*:
 
 ```math
 \mathrm{Tr}\!\left(\Pi_k\frac{(H\circ T)^{\mathsf T}}L\right)
@@ -122,8 +128,22 @@ D\!\left(\frac{G_k^{\mathsf T}}L,
 
 If $`\overline F\ge2/3`$, this distance is below $`0.746`$. The harmonic probability difference is greater than $`0.841`$, which is impossible because any one measurement's probability difference is bounded by half trace distance. Hence $`k>N/32`$. Combined with the retry construction, this gives the linear copy law at fixed accuracy.
 
-## Keep the endpoint and its boundary together
+## Measure progress from the uniform guess
 
-The theorem is a $`\Theta(N)`$ specimen law in the stated large-codomain regime, including arbitrary collective operations and garbage. The square-root reversible-oracle law is inherited prior work. The result does not provide a sharp vanishing-error law or an application runtime advantage. If $`M=N`$, the image is the entire known range and its uniform state needs no specimens; this is why the codomain promise matters.
+With four addresses and five values, the uniform state on five values scores $`4/5`$. A projection succeeds with probability $`1/4`$. Otherwise use the uniform guess. This gives
+
+```math
+\frac14+\frac34\cdot\frac45=\frac{17}{20}.
+```
+
+The increase of $`1/20`$ removes one quarter of the available error. Three attempts remove $`1-(3/4)^3=37/64`$ of it, enough for half. This calculation gives a sufficient budget. It does not assert exact optimality at four addresses.
+
+For the general [converse](../science/fidelity_gain.md), carry the missing fraction $`q`$ through both harmonic estimates. In the input, count how much the range and address transposition sums differ. In the output, ask if a single fixed value belongs to the image. Splitting by a domain symmetry label is safe after averaging over address permutations. The target depends only on the image.
+
+## Which count may we measure?
+
+Two copies contain either one distinct address or two. If we record that number, the alternatives become a mixture. If we erase the record and send the two alternatives into the same garbage registers, the target projection can add their **amplitudes**. Its probability contains a cross term. With more copies [pair neighboring counts](../science/coherent_pairing.md) and retain only the pair label. The [finite checks](../verification/README.md) contract both branches explicitly.
+
+At $`M=2N`$ with about $`\sqrt N`$ copies, repetitions become common. Pairing raises the order of the gain from $`N^{-1/2}`$ to $`N^{-1/4}`$. Both still vanish. Recovering a fixed share of the remaining error takes order $`N`$ copies at every $`M>N`$. At $`M=N`$ there is no error left.
 
 For the complete story, follow the [30 milestones](milestones.md). For specialist details, use the [scientific index](../science/README.md), [related-work comparison](../references/RELATED_WORK.md) and [finite verification](../verification/README.md). The selected Childs notes remain the single educational anchor; the linked research papers supply the exact inherited proof ingredients.

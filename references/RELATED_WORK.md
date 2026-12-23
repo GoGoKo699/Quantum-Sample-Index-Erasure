@@ -14,6 +14,8 @@ Their injection association scheme also supplies the proof's representation fram
 
 The addition here is the high minimal-sector mass of the **copy-input Gram**, together with a finite-cutoff final-state estimate and an approximation argument for unrestricted processors. These establish the linear specimen lower bound. The matching index-projection/retry upper bound is elementary. The earlier oracle lower bound alone transfers only a square-root specimen lower bound, because one oracle call can prepare one specimen.
 
+The [gain theorem](../science/fidelity_gain.md) also uses Young branching and the same multiplicity-free injection decomposition. It compresses a marked-value indicator to evaluate the return to a matching block exactly. A transposition deficit estimate retains the missing fraction of the range, and domain averaging isolates the contribution of repeated addresses. The [attaining operation](../science/coherent_pairing.md) makes neighboring counts interfere by erasing the distinguishing record. The uniformity in range concerns copies only. The query theorem above keeps its original hypotheses.
+
 ## Why generic sample-based search is not the restricted lower bound
 
 [Kimmel, Lin, Low, Ozols and Yoder (2017)](https://doi.org/10.1038/s41534-017-0013-7), [arXiv:1608.00281](https://arxiv.org/abs/1608.00281), already showed that the square-root search advantage can disappear when a starting-state unitary is replaced by copies. Their Lemma 3 treats a decision promise on the weight $`w`$ of an arbitrary unknown starting state in a known target subspace, with copy cost $`\Theta(\log(1/\epsilon)/w)`$.
@@ -34,6 +36,6 @@ For the injection specialization, the conditional states are the known basis ray
 
 ## Scope of the contribution
 
-The result identifies the specimen cost of one structured quantum-data conversion. It does not claim that copies and reversible access were previously interchangeable, that every erasure or ensemble transformation has the same cost, or that the oracle comparison establishes an application-level speedup. The finite large-codomain and fixed-error qualifications remain in the [theorem's model](../science/model.md).
+The result identifies the specimen cost of one structured quantum-data conversion. It does not claim that copies and reversible access were previously interchangeable, that every erasure or ensemble transformation has the same cost, or that the oracle comparison establishes an application-level speedup. The qualifications for the separate fixed-error comparison remain in the [theorem's model](../science/model.md).
 
 The comparisons above identify the inherited conclusions and the remaining theorem. They are not an exhaustive priority certificate. Publication metadata and source versions are recorded in the [BibTeX file](references.bib).
